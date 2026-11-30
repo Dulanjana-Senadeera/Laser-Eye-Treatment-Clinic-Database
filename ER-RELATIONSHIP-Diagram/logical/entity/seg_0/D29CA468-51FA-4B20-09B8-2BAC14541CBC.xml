@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D29CA468-51FA-4B20-09B8-2BAC14541CBC" name="STAFF">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:58:40 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Staff_ID" id="8B46B374-0EF6-02FD-8D90-A1367066DA29">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:59:03 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="S_FName" id="968F10D0-71BA-5400-DFB1-AE1584828BC9">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:00:00 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="S_LName" id="8A70DF6B-C6D6-F9F8-AFBF-EAD9800520D2">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:01:09 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="S_Role" id="2AC416A7-6AA7-599A-5B5A-5B3283617111">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:01:46 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="S_speciality" id="E062E894-7309-0E49-4670-6096EA66433B">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:02:37 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="S_HireDate" id="B464AEEE-1340-28FF-6676-9A265CCD58F7">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:03:28 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4E33F1C8-DEDA-A6F9-C6EB-93C69192E30D" name="STAFF PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:59:46 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8B46B374-0EF6-02FD-8D90-A1367066DA29</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

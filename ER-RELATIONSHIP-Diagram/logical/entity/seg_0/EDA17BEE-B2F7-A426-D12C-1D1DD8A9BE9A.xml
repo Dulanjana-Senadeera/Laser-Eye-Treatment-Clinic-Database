@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EDA17BEE-B2F7-A426-D12C-1D1DD8A9BE9A" name="APPOINTMENT">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:04:43 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Appt_ID" id="61C0AFBC-F119-D6AD-246D-368E620BAA3E">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:05:17 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Appt_Date" id="0A9BA946-4ADE-1593-82D2-2C72A497EF16">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:06:16 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Appt_Time" id="69A0E167-AFB8-162D-A467-B23A26EAD89E">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:06:43 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Patient_ID" id="37E0F471-DC78-57E2-F5DF-27356CCD81D3">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:07:36 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Staff_ID" id="9F533C2F-F3B7-6219-D08D-6A2CB87C7B48">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:09:28 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Appt_Type" id="988B06F4-25AB-20C3-EBA8-3978380CB89D">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:13:01 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Appt_Status" id="F1E7D7ED-58FD-7993-7311-4736D3E48181">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:13:43 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Patient_ID1" id="F283EA16-A530-505F-D03A-04479E5F7469">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 14:15:56 UTC</createdTime>
+<generatorID>21F336ED-B748-3B67-7C6F-D240103096EC</generatorID>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<referedAttribute>9D772E64-B565-878F-781B-3B84B7D92562</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Staff_ID1" id="6DD5C953-EC55-0173-5AB1-526A908D8519">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 14:16:26 UTC</createdTime>
+<generatorID>95CAD372-DF3B-06BA-267A-636A83645EF8</generatorID>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<referedAttribute>8B46B374-0EF6-02FD-8D90-A1367066DA29</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B450E1A2-09B8-A59C-DD13-249A39CDB5F1" name="APPOINTMENT PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:05:39 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>61C0AFBC-F119-D6AD-246D-368E620BAA3E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

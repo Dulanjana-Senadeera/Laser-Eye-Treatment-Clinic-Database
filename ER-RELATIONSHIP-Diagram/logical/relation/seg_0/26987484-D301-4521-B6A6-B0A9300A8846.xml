@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Taking" directorySegmentName="seg_0" id="26987484-D301-4521-B6A6-B0A9300A8846">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 14:11:10 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<sourcePk>5499051C-AF63-3FB0-65C7-0B96851D532F</sourcePk>
+<targetPk>40CB7191-4AE1-880B-EADF-503980AC73D8</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Dispensing</nameOnSource>
+<nameOnTarget>Receiver</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>12A921F7-B788-9233-66EF-597DD9B1CE2F</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>E5764564-6E8C-D876-4B85-DF44930594C6</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E5764564-6E8C-D876-4B85-DF44930594C6" name="PATIENT">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:52:58 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Patient_ID" id="9D772E64-B565-878F-781B-3B84B7D92562">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:53:37 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="P_FName" id="0AC6E87F-0B52-1C72-3915-89F402E378B9">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:54:37 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="P_LName" id="A9FDE88B-58C0-105A-D522-9FF663AC0F20">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:55:30 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="P_Email" id="77AB9E97-F30E-1F5E-DB3F-949F67C3EA42">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:56:17 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="P_Address" id="DD778926-063E-0708-72FC-5EEC13C31C14">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:56:52 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Consent_Date" id="A863E7C7-C964-5420-A982-C2F32ACC79F8">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:57:31 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="40CB7191-4AE1-880B-EADF-503980AC73D8" name="PATIENT PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:54:34 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9D772E64-B565-878F-781B-3B84B7D92562</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="670F240F-51AB-8DBF-F97D-E871C71DF9CA" name="PRE_OP_MEASUREMET">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:20:53 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Treatment_ID" id="1F0339B1-42B1-BA57-D3DF-7AC0472A8A1F">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:21:27 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Eye" id="218F8149-07C2-D47B-83BA-8C73076B3EAA">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:22:51 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Mass_Date" id="DAFCB5BD-E93F-B958-29B9-FAE76C81B813">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:23:15 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Sphere_Value" id="3B75E332-535B-7140-85C7-3AC1D2288272">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:24:06 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Corneal_Thickness" id="7E01BC1C-9CDA-4411-BE2D-1BDADB5D6E11">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:24:36 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Treatment_ID1" id="843750DE-DD8D-C3F9-3C4C-F6F4C86832B2">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 14:21:10 UTC</createdTime>
+<generatorID>9DC13C52-7DAB-198D-F171-36ADE4A5158F</generatorID>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<referedAttribute>698B1690-9B23-C71A-89D8-3E4FC3E935FF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FF60FAFA-F01D-689B-14E5-BDAF89F16AB3" name="PRE_OP_MEASUREMET PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 13:21:46 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1F0339B1-42B1-BA57-D3DF-7AC0472A8A1F</attributeRef>
+<attributeRef>218F8149-07C2-D47B-83BA-8C73076B3EAA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

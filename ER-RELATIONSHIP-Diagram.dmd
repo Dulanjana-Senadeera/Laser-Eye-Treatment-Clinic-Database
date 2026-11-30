@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ER-RELATIONSHIP-Diagram" id="A1A858D1-A1F0-84FF-5803-948A36915D2C" version="3.5">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:52:47 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>A1A858D1-A1F0-84FF-5803-948A36915D2C</designId>
+</OSDM_Design>

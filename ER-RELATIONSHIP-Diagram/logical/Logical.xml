@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="CA84CE2E-225A-E4FF-8C1E-974BDAB93535" mainViewID="84C2048B-62C2-15DE-1397-0E3DFA2CFCBB">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 12:52:47 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

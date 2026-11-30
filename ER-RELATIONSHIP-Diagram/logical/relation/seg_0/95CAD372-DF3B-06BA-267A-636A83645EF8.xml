@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_3" directorySegmentName="seg_0" id="95CAD372-DF3B-06BA-267A-636A83645EF8">
+<createdBy>HP</createdBy>
+<createdTime>2025-11-29 14:06:34 UTC</createdTime>
+<ownerDesignName>ER-RELATIONSHIP-Diagram</ownerDesignName>
+<engineerTo>
+<item key="28842FBE-7E45-93EF-1BD6-CD86CC04331A" value="true"/>
+</engineerTo>
+<sourcePk>4E33F1C8-DEDA-A6F9-C6EB-93C69192E30D</sourcePk>
+<targetPk>B450E1A2-09B8-A59C-DD13-249A39CDB5F1</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Performs</nameOnSource>
+<nameOnTarget>Schedules</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D29CA468-51FA-4B20-09B8-2BAC14541CBC</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>EDA17BEE-B2F7-A426-D12C-1D1DD8A9BE9A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
